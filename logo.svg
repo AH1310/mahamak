@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 713 809" width="713" height="809">
+  <defs>
+    <linearGradient id="blueGreen" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2442b5"/>
+      <stop offset="48%" stop-color="#087f9d"/>
+      <stop offset="100%" stop-color="#19b889"/>
+    </linearGradient>
+    <linearGradient id="checkGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2543b8"/>
+      <stop offset="48%" stop-color="#087ba6"/>
+      <stop offset="100%" stop-color="#20bd8b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="713" height="809" fill="#ffffff"/>
+
+  <!-- إطار الورقة -->
+  <path d="M180 273 V160 Q180 116 224 116 H466"
+        fill="none" stroke="url(#blueGreen)"
+        stroke-width="36" stroke-linecap="butt"/>
+
+  <path d="M497 274 V410 Q497 454 453 454 H310"
+        fill="none" stroke="url(#blueGreen)"
+        stroke-width="36" stroke-linecap="butt"/>
+
+  <!-- خطوط القائمة -->
+  <rect x="243" y="185" width="24" height="24" fill="#2545b8"/>
+  <path d="M282 197 H396 L374 209 H282 Z" fill="url(#blueGreen)"/>
+
+  <rect x="243" y="232" width="24" height="24" fill="#2545b8"/>
+  <path d="M282 244 H349 L328 256 H282 Z" fill="url(#blueGreen)"/>
+
+  <!-- علامة الصح -->
+  <path d="M103 315 L164 257 L261 350 L514 104 L575 164 L261 468 Z"
+        fill="url(#checkGradient)"/>
+
+  <!-- اسم مهامك -->
+  <text x="356" y="632"
+        text-anchor="middle"
+        font-family="Arial, Tahoma, sans-serif"
+        font-size="126"
+        font-weight="bold"
+        fill="#2443b5"
+        direction="rtl"
+        unicode-bidi="plaintext">مهامك</text>
+</svg>

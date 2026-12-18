@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "مهامك - Mahamak",
+  "short_name": "مهامك",
+  "description": "إدارة المهام والجداول والأهداف مع حفظ محلي وإمكانية العمل دون إنترنت",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "713x713",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
